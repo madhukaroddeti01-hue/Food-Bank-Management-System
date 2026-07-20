@@ -1,1 +1,3 @@
 rice 3
+rice 4
+rice 2
